@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gerardo de Tabuada Interativo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body><center>
+  <h1>Gerador de Tabuada Interativo</h1>
+
+  <div class="container">
+    <label for="numero">Digite um número (1 a 10):</label>
+    <input type="number" id="numero" min="1" max="10" placeholder="Ex: 5">
+
+    <label for="operacao">Escolha a operação:</label>
+    <select id="operacao">
+      <option value="*">Multiplicação</option>
+      <option value="+">Soma</option>
+      <option value="-">Subtração</option>
+      <option value="/">Divisão</option>
+    </select>
+
+    <div class="botoes">
+      <button id="gerarBtn">Gerar Tabuada</button>
+      <button id="limparBtn" class="limpar">Limpar</button>
+    </div>
+
+    <div id="resultado"></div>
+  </div>
+</center>
+  <script src="script.js"></script>
+</body>
+</html>

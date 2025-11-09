@@ -1,0 +1,19 @@
+# Aula 1 - Desenvolvimento em JavaScript
+
+## 🧠 Objetivo
+Criar uma página web interativa para gerar tabuadas com operações básicas (soma, subtração, multiplicação e divisão), utilizando HTML, CSS e JavaScript.
+
+## 🚀 Funcionalidades
+- Seleção de operação matemática
+- Geração automática da tabuada
+- Botão para limpar os resultados
+- Estrutura organizada com arquivos separados
+
+## 🧩 Tecnologias
+- HTML5
+- CSS3
+- JavaScript (ES6)
+
+## 👨‍💻 Autor
+[Sergio Augusto Santos Amaral](https://github.com/sergio-augusto-santos/aula1-desenvolvimento-javascript-tabuada)
+
